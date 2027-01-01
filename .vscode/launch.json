@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "DemandPulse", "type": "debugpy", "request": "launch", "module": "demandpulse", "justMyCode": true },
+    { "name": "Tests", "type": "debugpy", "request": "launch", "module": "pytest", "args": ["-q"] }
+  ]
+}
