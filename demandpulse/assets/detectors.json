@@ -1,0 +1,108 @@
+{
+ "series": 60,
+ "window": 120,
+ "detectors": {
+  "shape": {
+   "false_per_year": 0.10520681064832925,
+   "sudden": {
+    "found": 0.95,
+    "delay": 23.0,
+    "off_by": 1.0
+   },
+   "gradual": {
+    "found": 0.8833333333333333,
+    "delay": 64.0,
+    "off_by": 29.0
+   },
+   "level": {
+    "found": 0.06666666666666667,
+    "delay": 56.0,
+    "off_by": 7.0
+   }
+  },
+  "ph": {
+   "false_per_year": 0.06512802563944191,
+   "sudden": {
+    "found": 0.48333333333333334,
+    "delay": 56.0,
+    "off_by": 1.0
+   },
+   "gradual": {
+    "found": 0.3,
+    "delay": 91.0,
+    "off_by": 25.5
+   },
+   "level": {
+    "found": 0.08333333333333333,
+    "delay": 18.0,
+    "off_by": 3.0
+   }
+  },
+  "adwin": {
+   "false_per_year": 0.05510832938722008,
+   "sudden": {
+    "found": 0.7,
+    "delay": 39.5,
+    "off_by": 1.0
+   },
+   "gradual": {
+    "found": 0.45,
+    "delay": 88.0,
+    "off_by": 27.0
+   },
+   "level": {
+    "found": 0.2833333333333333,
+    "delay": 16.0,
+    "off_by": 1.0
+   }
+  },
+  "ks": {
+   "false_per_year": 0.06763294970249738,
+   "sudden": {
+    "found": 0.6166666666666667,
+    "delay": 28.0,
+    "off_by": 1.0
+   },
+   "gradual": {
+    "found": 0.48333333333333334,
+    "delay": 84.0,
+    "off_by": 24.0
+   },
+   "level": {
+    "found": 0.5333333333333333,
+    "delay": 21.0,
+    "off_by": 0.5
+   }
+  }
+ },
+ "errors": {
+  "none": {
+   "adaptive": 0.13111028738603428,
+   "static": 0.13145968923156173,
+   "rolling": 0.1344691530671887,
+   "growing": 0.13056194429184415,
+   "adaptive_best": 0.0
+  },
+  "sudden": {
+   "adaptive": 0.139704149297085,
+   "static": 0.2843052450333594,
+   "rolling": 0.17633162010332923,
+   "growing": 0.24285551129706637,
+   "adaptive_best": 0.95
+  },
+  "gradual": {
+   "adaptive": 0.1423047190561035,
+   "static": 0.26987270275613134,
+   "rolling": 0.17261295011235084,
+   "growing": 0.23377334571046404,
+   "adaptive_best": 0.9
+  },
+  "level": {
+   "adaptive": 0.13838904265066118,
+   "static": 0.1379228149648785,
+   "rolling": 0.14184858583474733,
+   "growing": 0.13758705515299366,
+   "adaptive_best": 0.016666666666666666
+  }
+ }
+}
